@@ -1,3 +1,6 @@
 [submodule "TaskManager"]
 	path = TaskManager
 	url = https://github.com/Parmeetkaur01/TaskManager.git
+[submodule "external-tools"]
+	path = external-tools
+	url = https://github.com/Parmeetkaur01/TaskManager.git
